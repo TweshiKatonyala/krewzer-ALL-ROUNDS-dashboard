@@ -141,7 +141,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 40px}
 
   <section class="card" id="funnel">
     <h2 class="t">From visit to app</h2>
-    <p class="sub">Krewzer's own figures for the Round 4 and Round 5 weeks. They also include visitors who did not come from the ads and some internal tests, and tracking could not link them to a specific ad.</p>
+    <p class="sub">Krewzer's own figures for the Round 4 and Round 5 weeks. They also include visitors who did not come from the ads and some internal tests, and tracking could not link them to a specific ad. Round 5 App Store figures are final (updated on 14 December 2026).</p>
     <div class="funnel">
       <div class="fcol"><h3>Listeners: visits to the download page, then app downloads</h3><div id="fL"></div></div>
       <div class="fcol"><h3>Artists: page views, then completed track submissions</h3><div id="fA"></div>
@@ -154,7 +154,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 40px}
     <p class="sub">The main findings from the five rounds.</p>
     <div class="learn">
       <div><h3>Visitors are cheap to reach</h3><p>In Rounds 2, 4 and 5, one page view cost between €0.04 and €0.08. Almost every result came from short vertical videos and images in Instagram and Facebook Reels.</p></div>
-      <div><h3>Few visitors became users</h3><p>Less than 1 in 100 visits to the download page led to a download. The path from the ad to the app store needs fixing before Krewzer spends more.</p></div>
+      <div><h3>Few visitors became users</h3><p>Only 0.4% to 1.1% of visits to the download page led to a download. The path from the ad to the app store needs fixing before Krewzer spends more.</p></div>
       <div><h3>How a test is set up changes the answer</h3><p>Only when every ad had the same budget (Round 3) did every message get a fair test. When Meta chose freely, it put 85–100% of the budget on one ad.</p></div>
     </div>
   </section>
@@ -217,7 +217,7 @@ document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('clic
  if(key=='r') fr=b.dataset.r; else fa=b.dataset.a; draw();}));
 draw();
 // funnel
-const fl=[['Round 4 (23–29 November)',1390,5],['Round 5 (30 November – 6 December)',1480,14]], fa2=[['Round 4',2351,3],['Round 5',1150,5]];
+const fl=[['Round 4 (23–29 November)',1390,5],['Round 5 (30 November – 6 December)',1480,16]], fa2=[['Round 4',2351,3],['Round 5',1150,5]];
 document.getElementById('fL').innerHTML=fl.map(([l,v,d])=>`<div class="frow"><div class="lbl">${l}</div><div class="track"><i style="width:${v/1500*100}%"></i><b style="width:${Math.max(d/1500*100,0.8)}%"></b></div><div class="fval">${n(v)} visits → <strong>${d} downloads (${(d/v*100).toFixed(1)}%)</strong></div></div>`).join('');
 document.getElementById('fA').innerHTML=fa2.map(([l,v,d])=>`<div class="frow"><div class="lbl">${l}</div><div class="track"><i style="width:${v/2400*100}%"></i><b style="width:${Math.max(d/2400*100,0.8)}%"></b></div><div class="fval">${n(v)} page views → <strong>${d} submissions</strong></div></div>`).join('');
 </script>
